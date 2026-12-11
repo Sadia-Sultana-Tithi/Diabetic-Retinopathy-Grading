@@ -1,0 +1,12 @@
+torch
+torchvision
+timm
+datasets
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+seaborn
+pillow
+jupyter
